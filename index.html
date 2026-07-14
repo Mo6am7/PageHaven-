@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codynn Books - Find your next perfect reading.</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Codynn Books</div>
+      <nav class="nav-links">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#ebook">Ebook</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#cart">Cart</a></li>
+        </ul>
+      </nav>
+      <div class="nav-right">
+        <i class="fas fa-search"></i>
+        <span>EN <i class="fas fa-chevron-down"></i></span>
+        <div class="user-avater">
+          <img
+            src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100"
+            alt="User Profile"
+          />
+        </div>
+        <div class="mobile-menu">
+          <i class="fas fa-bars" onclick="toggleMenu()"></i>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav" id="mobilenav">
+      <div class="close-menu">
+        <i class="fas fa-times" onclick="toggleMenu()"></i>
+      </div>
+      <ul>
+        <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+        <li><a href="#shop" onclick="toggleMenu()">Shop</a></li>
+        <li><a href="#ebook" onclick="toggleMenu()">Ebook</a></li>
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#cart" onclick="toggleMenu()">Cart</a></li>
+      </ul>
+    </div>
+    <section class="hero" id="hero">
+      <div class="hero-text">
+        <h1>
+          Find Your <br />
+          Next Book
+        </h1>
+        <p>Discover a world where every page brings new adventure.</p>
+        <button class="btn">
+          Explore Now <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+      <div class="book-slider-container">
+        <div class="book-slider">
+          <div class="book-card">
+            <img
+              src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=300"
+              alt="Book 1"
+            />
+          </div>
+          <div class="book-card">
+            <img
+              src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=300"
+              alt="Book 2"
+            />
+          </div>
+          <div class="book-card">
+            <img
+              src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300"
+              alt="Book 3"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="authors">
+      <div class="author-card">
+        <img
+          src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=100"
+          alt=""
+        />
+        <span>Author One</span>
+      </div>
+      <div class="author-card">
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=100"
+          alt=""
+        />
+        <span>Author Two</span>
+      </div>
+      <div class="author-card">
+        <img
+          src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300"
+          alt=""
+        />
+        <span>Author Three</span>
+      </div>
+    </section>
+    <section class="recommended" id="shop">
+      <div class="section-header">
+        <h2>Recommended Books</h2>
+        <a href="#" class="see-all"
+          >See All <i class="fas fa-arrow-right"></i
+        ></a>
+      </div>
+      <div class="books-grid">
+        <div class="book-item">
+          <img
+            src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=300"
+            alt=""
+          />
+          <h3>Book Title 1</h3>
+          <p>Author Name</p>
+          <div class="rading">⭐⭐⭐⭐⭐</div>
+          <div class="price">$25.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="book-item">
+          <img
+            src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300"
+            alt=""
+          />
+          <h3>Book Title 1</h3>
+          <p>Author Name</p>
+          <div class="rading">⭐⭐⭐⭐⭐</div>
+          <div class="price">$25.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="book-item">
+          <img
+            src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=300"
+            alt=""
+          />
+          <h3>Book Title 1</h3>
+          <p>Author Name</p>
+          <div class="rading">⭐⭐⭐⭐⭐</div>
+          <div class="price">$25.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="book-item">
+          <img
+            src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300"
+            alt=""
+          />
+          <h3>Book Title 1</h3>
+          <p>Author Name</p>
+          <div class="rading">⭐⭐⭐⭐⭐</div>
+          <div class="price">$25.99</div>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+    <section class="reviews" id="reviews">
+      <div class="section-header">
+        <h2>What OUR Readers Says</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="reviews-card">
+          <div class="review-header">
+            <img
+              src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=100"
+              alt=""
+            />
+            <div class="reviews-info">
+              <h4>jane Doe</h4>
+              <div class="rading">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <div class="reviews-text">
+            Amazing books! Highly recommended for anyone who loves adventure and
+            fantasy genres.
+          </div>
+        </div>
+        <div class="reviews-card">
+          <div class="review-header">
+            <img
+              src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=100"
+              alt=""
+            />
+            <div class="reviews-info">
+              <h4>jane Doe</h4>
+              <div class="rading">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <div class="reviews-text">
+            Amazing books! Highly recommended for anyone who loves adventure and
+            fantasy genres.
+          </div>
+        </div>
+        <div class="reviews-card">
+          <div class="review-header">
+            <img
+              src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=100"
+              alt=""
+            />
+            <div class="reviews-info">
+              <h4>jane Doe</h4>
+              <div class="rading">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <div class="reviews-text">
+            Amazing books! Highly recommended for anyone who loves adventure and
+            fantasy genres.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3 class="footer-logo">Codynn Books</h3>
+          <p>Your destination for discovering amazing books. We curate the best collection to inspire and educate readers worldwide.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">E-books</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="contact-info">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Book Street, Reading City</li>
+            <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-envelope"></i> info@paperhaven.com</li>
+            <li><i class="fas fa-clock"></i> Mon - Fri: 9AM - 6PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Codynn Books. All rights reserved. Designed with 💛</p>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
